@@ -1,0 +1,35 @@
+# 编译产物（可执行文件、目标文件）
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dll
+build/
+bin/
+out/
+dist/
+
+# 编译器 / IDE 生成的中间文件（Dev-C++、VS Code、CLion 等）
+*.layout
+*.depend
+*.stackdump
+*.gch
+*.pdb
+*.ilk
+*.idb
+.vscode/
+.idea/
+*.code-workspace
+
+# 系统自动生成的文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 临时文件和日志
+*.log
+*.tmp
+*.bak
+*.swp
+a.out

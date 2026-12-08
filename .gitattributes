@@ -1,0 +1,9 @@
+# 统一换行符，避免 Windows / macOS 协作时整文件 diff
+* text=auto
+
+*.c    text eol=lf
+*.h    text eol=lf
+*.md   text eol=lf
+*.bat  text eol=crlf
+
+*.exe  binary
